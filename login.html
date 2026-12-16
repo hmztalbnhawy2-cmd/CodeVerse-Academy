@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل الدخول | CodeVerse Academy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="login-page">
+
+        <div class="login-card">
+
+            <h1>CodeVerse Academy</h1>
+
+            <h2>مرحباً بعودتك!</h2>
+
+            <p>سجل دخولك لمواصلة رحلة التعلم.</p>
+
+            <form id="login-form">
+
+                <label for="email">البريد الإلكتروني</label>
+                <input type="email" id="email"
+                       placeholder="أدخل بريدك الإلكتروني" required>
+
+                <label for="password">كلمة المرور</label>
+                <div class="password-wrapper">
+    <input type="password" id="password"
+           placeholder="أدخل كلمة المرور" required>
+
+    <button type="button" id="toggle-password">
+        إظهار
+    </button>
+</div>
+                <button type="submit">تسجيل الدخول</button>
+
+            </form>
+<p id="login-message" class="form-message"></p>
+            <p class="register-link">
+                ليس لديك حساب؟
+                <a href="register.html">إنشاء حساب جديد</a>
+            </p>
+
+        </div>
+
+    </main>
+<script>
+    const passwordInput = document.getElementById("password");
+    const togglePassword = document.getElementById("toggle-password");
+
+    togglePassword.addEventListener("click", function () {
+        if (passwordInput.type === "password") {
+            passwordInput.type = "text";
+            togglePassword.textContent = "إخفاء";
+        } else {
+            passwordInput.type = "password";
+            togglePassword.textContent = "إظهار";
+        }
+    });
+
+    const loginForm = document.getElementById("login-form");
+
+    loginForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        const message = document.getElementById("login-message");
+
+        message.textContent = "واجهة تسجيل الدخول جاهزة، لكن يلزم ربطها بنظام حسابات حقيقي.";
+        message.className = "form-message success";
+    });
+</script>
+</body>
+</html>

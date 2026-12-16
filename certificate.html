@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شهادة إتمام الكورس | CodeVerse Academy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="certificate-page">
+
+        <div class="certificate">
+            <h1>CodeVerse Academy</h1>
+            <h2>شهادة إتمام الكورس</h2>
+
+            <p>تشهد أكاديمية CodeVerse بأن الطالب</p>
+
+            <h3 id="student-name">اسم الطالب</h3>
+
+            <p>قد أتم بنجاح كورس</p>
+
+            <h2 id="course-name">HTML</h2>
+
+            <p>وذلك تقديرًا لجهوده وإتمامه جميع الدروس.</p>
+
+            <div class="certificate-footer">
+                <span>CodeVerse Academy</span>
+                <span>شهادة إتمام</span>
+            </div>
+            <button onclick="window.print()" class="print-btn">
+    طباعة الشهادة
+</button>
+        </div>
+
+    </main>
+<script>
+    const params = new URLSearchParams(window.location.search);
+
+    const studentName = localStorage.getItem("studentName") || "اسم الطالب";
+    const courseName = params.get("course") || "HTML";
+
+    document.getElementById("student-name").textContent = studentName;
+    document.getElementById("course-name").textContent = courseName;
+</script>
+</body>
+</html>

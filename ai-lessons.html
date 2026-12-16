@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>كورس الذكاء الاصطناعي | CodeVerse Academy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <section class="lessons-hero">
+        <h1>رحلتك في عالم الذكاء الاصطناعي 🤖</h1>
+        <p>تعلم أساسيات الذكاء الاصطناعي واكتشف كيف تعمل التقنيات الذكية.</p>
+    </section>
+
+    <section class="learning-paths">
+
+        <h2>محتوى الكورس</h2>
+<div class="progress-section">
+    <h3>تقدمك في الكورس</h3>
+
+    <div class="progress-info">
+        <span>نسبة الإنجاز</span>
+        <span id="progress-text">0%</span>
+    </div>
+
+    <div class="progress-bar">
+        <div class="progress-fill" id="progress-fill"></div>
+    </div>
+
+    <p id="completed-count">أكملت 0 من 3 دروس</p>
+    <a href="certificate.html?course=AI"
+   id="ai-certificate-link"
+   style="display: none;"
+   class="start-btn">
+    احصل على شهادة الذكاء الاصطناعي
+</a>
+</div>
+        <div class="paths-container">
+
+            <div class="path-card">
+    <h3>الدرس الأول</h3>
+    <p>ما هو الذكاء الاصطناعي؟</p>
+    <button onclick="playLesson('1', 'مقدمة في الذكاء الاصطناعي')">ابدأ الدرس</button>
+    <button onclick="completeLesson(1)">تم إكمال الدرس</button>
+</div>
+
+<div class="path-card">
+    <h3>الدرس الثاني</h3>
+    <p>كيف تتعلم الآلات من البيانات؟</p>
+    <button onclick="playLesson('2', 'تعلم الآلة')">ابدأ الدرس</button>
+    <button onclick="completeLesson(2)">تم إكمال الدرس</button>
+</div>
+
+<div class="path-card">
+    <h3>الدرس الثالث</h3>
+    <p>استخدامات الذكاء الاصطناعي في حياتنا.</p>
+    <button onclick="playLesson('3', 'استخدامات الذكاء الاصطناعي')">ابدأ الدرس</button>
+    <button onclick="completeLesson(3)">تم إكمال الدرس</button>
+</div>
+
+        </div>
+
+        <div id="lesson-player" style="display: none;">
+
+    <h2 id="lesson-title"></h2>
+
+    <div class="video-container">
+        <iframe
+            id="youtube-player"
+            width="100%"
+            height="450"
+            src=""
+            title="AI Course Lesson"
+            frameborder="0"
+            allowfullscreen>
+        </iframe>
+    </div>
+
+    <button onclick="closeLesson()" class="close-lesson-btn">
+    ✕ إغلاق الفيديو
+</button>
+</div>
+    </section>
+
+    <script>
+    const studentName = localStorage.getItem("studentName");
+
+    if (!studentName) {
+        window.location.href = "login.html";
+    }
+
+    let completedLessons = JSON.parse(
+        localStorage.getItem("aiCompletedLessons") || "[]"
+    );
+
+   function playLesson(id, title) {
+    const videos = {
+        "1": "xYcrZx5ZATg",
+        "2": "o9CDyRcW-qQ",
+        "3": "vNLuqvH9br0"
+    };
+
+    document.getElementById("lesson-player").style.display = "block";
+    document.getElementById("lesson-title").textContent = title;
+
+    document.getElementById("youtube-player").src =
+        "https://www.youtube-nocookie.com/embed/" + videos[id];
+}
+    function closeLesson() {
+    document.getElementById("lesson-player").style.display = "none";
+
+    document.getElementById("youtube-player").src = "";
+}
+
+    function completeLesson(id) {
+        if (!completedLessons.includes(id)) {
+            completedLessons.push(id);
+            localStorage.setItem(
+                "aiCompletedLessons",
+                JSON.stringify(completedLessons)
+            );
+        }
+
+        updateProgress();
+    }
+
+    function updateProgress() {
+    const count = completedLessons.length;
+    const percentage = Math.round((count / 3) * 100);
+
+    document.getElementById("progress-text").textContent =
+        percentage + "%";
+
+    document.getElementById("progress-fill").style.width =
+        percentage + "%";
+
+    document.getElementById("completed-count").textContent =
+        "أكملت " + count + " من 3 دروس";
+
+    const certificateLink =
+        document.getElementById("ai-certificate-link");
+
+    certificateLink.style.display =
+        count === 3 ? "inline-block" : "none";
+}
+
+    updateProgress();
+</script>
+
+</body>
+</html>

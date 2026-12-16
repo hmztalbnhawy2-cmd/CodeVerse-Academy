@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دروس CSS | CodeVerse Academy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section class="lessons-hero">
+        <h1>تعلم CSS من الصفر</h1>
+        <p>تعلم تصميم المواقع وتنسيق الألوان والعناصر خطوة بخطوة.</p>
+    </section>
+
+    <section class="learning-paths">
+        <h2>محتوى الكورس</h2>
+<div class="progress-section">
+    <h3>تقدمك في الكورس</h3>
+
+    <div class="progress-info">
+        <span>نسبة الإنجاز</span>
+        <span id="progress-text">0%</span>
+    </div>
+
+    <div class="progress-bar">
+        <div class="progress-fill" id="progress-fill"></div>
+    </div>
+
+    <p id="completed-count">أكملت 0 من 3 دروس</p>
+    <a href="certificate.html?course=CSS"
+   id="css-certificate-link"
+   style="display: none;"
+   class="start-btn">
+   احصل على شهادة CSS
+</a>
+</div>
+<div class="video-section" id="video-player" style="display: none;">
+    <h2 id="video-title">عنوان الدرس</h2>
+<button onclick="closeLesson()" class="close-video-btn">
+    إغلاق الفيديو ✕
+</button>
+    <div class="video-container">
+        <iframe
+            id="lesson-video"
+            src=""
+            title="فيديو الدرس"
+            allowfullscreen>
+        </iframe>
+    </div>
+
+    <p class="video-channel">
+        القناة التعليمية: Elzero Web School
+    </p>
+</div>
+
+        <div class="path-card">
+    <h3>الدرس الأول</h3>
+    <p>مقدمة CSS</p>
+
+    <button onclick="playLesson('Iu1T7j2FA4M', 'الدرس الأول: مقدمة CSS')">
+        ابدأ الدرس
+    </button>
+
+    <button onclick="completeLesson(1)">
+        تم إكمال الدرس
+    </button>
+</div>
+            <div class="path-card">
+    <h3>الدرس الثاني</h3>
+    <p>كتابة أكواد CSS</p>
+
+    <button onclick="playLesson('RzPQgZWZcqw', 'الدرس الثاني: كتابة أكواد CSS')">
+        ابدأ الدرس
+    </button>
+
+    <button onclick="completeLesson(2)">
+        تم إكمال الدرس
+    </button>
+</div>
+            <div class="path-card">
+    <h3>الدرس الثالث</h3>
+    <p>تنسيق عناصر CSS</p>
+
+    <button onclick="playLesson('-wU_iQ38DF0', 'الدرس الثالث: تنسيق العناصر')">
+        ابدأ الدرس
+    </button>
+
+    <button onclick="completeLesson(3)">
+        تم إكمال الدرس
+    </button>
+</div>
+        </div>
+    </section>
+
+    <a href="lessons.html">العودة لمسارات التعلم</a>
+<script>
+    const studentName = localStorage.getItem("studentName");
+
+if (!studentName) {
+    window.location.href = "login.html";
+}
+function playLesson(videoId, title) {
+    const player = document.getElementById("video-player");
+    const video = document.getElementById("lesson-video");
+    const videoTitle = document.getElementById("video-title");
+
+    video.src = "https://www.youtube.com/embed/" + videoId;
+    videoTitle.textContent = title;
+
+    player.style.display = "block";
+
+    player.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+}
+function closeLesson() {
+    const player = document.getElementById("video-player");
+    const video = document.getElementById("lesson-video");
+
+    video.src = "";
+    player.style.display = "none";
+}
+const completedLessons = JSON.parse(
+    localStorage.getItem("cssCompletedLessons") || "[]"
+);
+
+function updateProgress() {
+    const count = completedLessons.length;
+    const percentage = Math.round((count / 3) * 100);
+
+    document.getElementById("progress-text").textContent =
+        percentage + "%";
+
+    document.getElementById("progress-fill").style.width =
+        percentage + "%";
+
+    document.getElementById("completed-count").textContent =
+        `أكملت ${count} من 3 دروس`;
+        const certificateLink = document.getElementById("css-certificate-link");
+
+if (certificateLink) {
+    certificateLink.style.display =
+        count === 3 ? "inline-block" : "none";
+}
+}
+
+function completeLesson(lessonNumber) {
+    if (!completedLessons.includes(lessonNumber)) {
+        completedLessons.push(lessonNumber);
+
+        localStorage.setItem(
+            "cssCompletedLessons",
+            JSON.stringify(completedLessons)
+        );
+    }
+
+    updateProgress();
+}
+
+updateProgress();
+</script>
+</body>
+</html>

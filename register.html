@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إنشاء حساب | CodeVerse Academy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="login-page">
+
+        <div class="login-card">
+
+            <h1>CodeVerse Academy</h1>
+
+            <h2>إنشاء حساب جديد</h2>
+
+            <p>انضم إلينا وابدأ رحلة تعلم البرمجة.</p>
+
+            <form id="register-form">
+
+                <label for="full-name">الاسم الكامل</label>
+                <input type="text" id="full-name"
+                       placeholder="أدخل اسمك الكامل" required>
+
+                <label for="register-email">البريد الإلكتروني</label>
+                <input type="email" id="register-email"
+                       placeholder="أدخل بريدك الإلكتروني" required>
+
+                <label for="register-password">كلمة المرور</label>
+                <div class="password-wrapper">
+    <input type="password" id="register-password"
+           placeholder="أنشئ كلمة مرور" minlength="8" required>
+    <button type="button" id="toggle-register-password">
+        إظهار
+    </button>
+</div>
+
+                <label for="confirm-password">تأكيد كلمة المرور</label>
+                <div class="password-wrapper">
+    <input type="password" id="confirm-password"
+           placeholder="أعد كتابة كلمة المرور" minlength="8" required>
+    <button type="button" id="toggle-confirm-password">
+        إظهار
+    </button>
+</div>
+                <button type="submit">إنشاء الحساب</button>
+
+            </form>
+<p id="register-message" class="form-message"></p>
+            <p class="register-link">
+                لديك حساب بالفعل؟
+                <a href="login.html">تسجيل الدخول</a>
+            </p>
+
+        </div>
+
+    </main>
+<script>
+    const registerForm = document.getElementById("register-form");
+
+    registerForm.addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const password = document.getElementById("register-password").value;
+    const confirmPassword = document.getElementById("confirm-password").value;
+    const message = document.getElementById("register-message");
+
+    if (password !== confirmPassword) {
+        message.textContent = "كلمتا المرور غير متطابقتين!";
+        message.className = "form-message error";
+        return;
+    }
+const studentName = document.getElementById("full-name").value.trim();
+localStorage.setItem("studentName", studentName);
+    
+    message.textContent = "تم التحقق من البيانات بنجاح!";
+    message.className = "form-message success";
+});
+</script>
+<script>
+    const registerPassword = document.getElementById("register-password");
+    const toggleRegisterPassword = document.getElementById("toggle-register-password");
+
+    toggleRegisterPassword.addEventListener("click", function () {
+        if (registerPassword.type === "password") {
+            registerPassword.type = "text";
+            toggleRegisterPassword.textContent = "إخفاء";
+        } else {
+            registerPassword.type = "password";
+            toggleRegisterPassword.textContent = "إظهار";
+        }
+    });
+</script>
+<script>
+    const confirmPassword = document.getElementById("confirm-password");
+    const toggleConfirmPassword = document.getElementById("toggle-confirm-password");
+
+    toggleConfirmPassword.addEventListener("click", function () {
+        if (confirmPassword.type === "password") {
+            confirmPassword.type = "text";
+            toggleConfirmPassword.textContent = "إخفاء";
+        } else {
+            confirmPassword.type = "password";
+            toggleConfirmPassword.textContent = "إظهار";
+        }
+    });
+</script>
+
+</body>
+</html>

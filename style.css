@@ -1,0 +1,1649 @@
+
+/* إعدادات الموقع الأساسية */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0b1020;
+    color: #ffffff;
+    direction: rtl;
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    gap: 20px;
+}
+
+/* العنوان الرئيسي */
+
+h1 {
+    font-size: 42px;
+    color: #8b7cff;
+    text-align: center;
+}
+
+/* الفقرة */
+
+p {
+    font-size: 19px;
+    color: #b8c1d9;
+    text-align: center;
+}
+
+/* شريط التنقل */
+
+.navbar {
+    width: 100%;
+    min-height: 85px;
+    padding: 15px 7%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background-color: #11182b;
+    border-bottom: 1px solid #27304a;
+}
+
+/* شعار المنصة */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+}
+
+.logo-icon {
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: linear-gradient(135deg, #7965ff, #24c8e5);
+    border-radius: 12px;
+
+    color: white;
+    font-size: 25px;
+}
+
+/* روابط التنقل */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.nav-links a {
+    color: #b8c1d9;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #8b7cff;
+}
+
+/* أزرار الحساب */
+
+.nav-buttons {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.nav-buttons button {
+    padding: 12px 19px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.login-btn,
+.signup-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 11px 22px;
+    border-radius: 9px;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.login-btn {
+    background: transparent;
+    color: white;
+    border: 1px solid #59617a;
+}
+
+.login-btn:hover {
+    background: #202842;
+    border-color: #7965ff;
+}
+
+.signup-btn {
+    background: #7965ff;
+    color: white;
+    border: 1px solid #7965ff;
+}
+
+.signup-btn:hover {
+    background: #6853ed;
+    transform: translateY(-2px);
+}
+
+.nav-buttons button:hover {
+    transform: translateY(-2px);
+    opacity: 0.85;
+}
+
+/* القسم الرئيسي */
+
+.hero {
+    width: 100%;
+    min-height: 600px;
+    padding: 90px 7%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+
+    background:
+        radial-gradient(circle at 15% 50%, #25205a 0%, transparent 35%),
+        #0b1020;
+}
+
+/* محتوى القسم */
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-badge {
+    display: inline-block;
+    padding: 10px 18px;
+
+    background: #1b2140;
+    border: 1px solid #484078;
+    border-radius: 30px;
+
+    color: #a99aff;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    line-height: 1.6;
+    text-align: right;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.hero-content h1 span {
+    color: #927dff;
+}
+
+.hero-content p {
+    color: #aeb8d0;
+    font-size: 17px;
+    line-height: 2;
+    text-align: right;
+    max-width: 540px;
+}
+
+/* الأزرار */
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.hero-buttons button {
+    padding: 15px 25px;
+    border-radius: 9px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.start-btn {
+    background: #7965ff;
+    border: none;
+    color: white;
+
+    padding: 14px 28px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.start-btn:hover {
+    background: #6651ed;
+    transform: translateY(-3px);
+}
+
+.explore-btn {
+    background: transparent;
+    border: 1px solid #59617a;
+    color: white;
+
+    padding: 14px 28px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.explore-btn:hover {
+    background: #59617a;
+    transform: translateY(-3px);
+}
+
+.hero-buttons button:hover {
+    transform: translateY(-4px);
+}
+
+/* الإحصائيات */
+
+.hero-stats {
+    display: flex;
+    gap: 40px;
+    margin-top: 45px;
+}
+
+.hero-stats div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.hero-stats strong {
+    color: #a18dff;
+    font-size: 25px;
+}
+
+.hero-stats span {
+    color: #aeb8d0;
+    font-size: 13px;
+}
+
+/* نافذة الأكواد */
+
+.code-window {
+    flex: 1;
+    max-width: 520px;
+    min-height: 310px;
+
+    background: #131c32;
+    border: 1px solid #343e5c;
+    border-radius: 15px;
+
+    overflow: hidden;
+    box-shadow: 0 20px 60px #00000055;
+}
+
+.code-header {
+    height: 55px;
+    background: #1b2540;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 20px;
+    color: #b8c1d9;
+    font-size: 13px;
+}
+
+.window-dots {
+    display: flex;
+    gap: 7px;
+}
+
+.window-dots span {
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    background: #ff6464;
+}
+
+.window-dots span:nth-child(2) {
+    background: #ffc45c;
+}
+
+.window-dots span:nth-child(3) {
+    background: #55d68b;
+}
+
+.code-content {
+    padding: 35px 25px;
+    direction: ltr;
+    text-align: left;
+
+    font-family: Consolas, monospace;
+    font-size: 15px;
+    line-height: 2;
+    color: #e0e6f5;
+}
+
+.code-content .indent {
+    padding-left: 25px;
+}
+
+.code-purple {
+    color: #c792ea;
+}
+
+.code-yellow {
+    color: #ffcb6b;
+}
+
+.code-green {
+    color: #c3e88d;
+}
+
+.code-footer {
+    padding: 13px 20px;
+    border-top: 1px solid #343e5c;
+
+    display: flex;
+    justify-content: space-between;
+
+    color: #8c9ab8;
+    font-size: 12px;
+}
+
+/* قسم الكورسات */
+
+.courses-section {
+    width: 100%;
+    padding: 90px 7%;
+    background-color: #0e1528;
+}
+
+/* عنوان القسم */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-badge {
+    color: #a18dff;
+    background: #201d42;
+    padding: 9px 18px;
+    border-radius: 30px;
+    font-size: 14px;
+}
+
+.section-heading h2 {
+    color: white;
+    font-size: 38px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+.section-heading h2 span {
+    color: #927dff;
+}
+
+.section-heading p {
+    color: #aeb8d0;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* حاوية الكورسات */
+
+.courses-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+/* بطاقة الكورس */
+
+.course-card {
+    position: relative;
+    background: #151f36;
+    border: 1px solid #293653;
+    border-radius: 15px;
+
+    padding: 25px 20px;
+
+    transition: 0.3s;
+}
+
+.course-card:hover {
+    transform: translateY(-8px);
+    border-color: #7965ff;
+    box-shadow: 0 15px 35px #00000035;
+}
+
+/* أيقونة الكورس */
+
+.course-icon {
+    width: 65px;
+    height: 65px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 14px;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.html-icon {
+    background: #39232c;
+}
+
+.css-icon {
+    background: #202d50;
+}
+
+.js-icon {
+    background: #3a3520;
+}
+
+.ai-icon {
+    background: #30254b;
+}
+
+/* مستوى الكورس */
+
+.course-level {
+    color: #9e8cff;
+    background: #29234d;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+/* معلومات الكورس */
+
+.course-card h3 {
+    color: white;
+    font-size: 19px;
+    margin-top: 20px;
+    margin-bottom: 12px;
+}
+
+.course-card p {
+    color: #aeb8d0;
+    font-size: 13px;
+    line-height: 1.9;
+    text-align: right;
+    min-height: 75px;
+}
+
+/* عدد الدروس والمدة */
+
+.course-info {
+    display: flex;
+    justify-content: space-between;
+    gap: 5px;
+
+    color: #8998b5;
+    font-size: 11px;
+
+    padding: 18px 0;
+    border-top: 1px solid #293653;
+}
+
+/* زر الكورس */
+
+.course-btn {
+    width: 100%;
+    padding: 12px;
+
+    background: #7965ff;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 14px;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.course-btn:hover {
+    background: #6250e5;
+}
+
+/* قسم مميزات المنصة */
+
+.features-section {
+    width: 100%;
+    padding: 90px 7%;
+
+    background:
+        radial-gradient(circle at 85% 50%, #1c1b43 0%, transparent 35%),
+        #0b1020;
+}
+
+/* حاوية المميزات */
+
+.features-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+/* بطاقة الميزة */
+
+.feature-card {
+    padding: 30px 22px;
+
+    background: #151f36;
+    border: 1px solid #293653;
+    border-radius: 15px;
+
+    text-align: center;
+
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    border-color: #7965ff;
+
+    box-shadow: 0 15px 35px #00000035;
+}
+
+/* أيقونات المميزات */
+
+.feature-icon {
+    width: 75px;
+    height: 75px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: 0 auto 22px;
+
+    background: #29234d;
+    border-radius: 18px;
+
+    font-size: 32px;
+}
+
+/* عناوين المميزات */
+
+.feature-card h3 {
+    color: white;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+/* وصف المميزات */
+
+.feature-card p {
+    color: #aeb8d0;
+    font-size: 13px;
+    line-height: 2;
+    text-align: center;
+}
+
+/* قسم الدعوة للتعلم */
+
+.cta-section {
+    width: 100%;
+    padding: 90px 7%;
+    background: #0e1528;
+}
+
+.cta-container {
+    position: relative;
+    overflow: hidden;
+
+    width: 100%;
+    padding: 75px 30px;
+
+    text-align: center;
+
+    background:
+        radial-gradient(circle at 10% 20%, #5946c7 0%, transparent 40%),
+        linear-gradient(135deg, #24204f, #151d3b);
+
+    border: 1px solid #51468d;
+    border-radius: 22px;
+}
+
+/* الشارة */
+
+.cta-badge {
+    display: inline-block;
+
+    padding: 10px 18px;
+
+    background: #ffffff15;
+    border: 1px solid #ffffff30;
+    border-radius: 30px;
+
+    color: #d4caff;
+    font-size: 14px;
+}
+
+/* العنوان */
+
+.cta-container h2 {
+    color: white;
+    font-size: 38px;
+    line-height: 1.7;
+
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+.cta-container h2 span {
+    color: #b8aaff;
+}
+
+/* الوصف */
+
+.cta-container p {
+    max-width: 650px;
+    margin: 0 auto;
+
+    color: #d0cce9;
+    font-size: 16px;
+    line-height: 2;
+}
+
+/* الزر */
+
+.cta-btn {
+    margin-top: 30px;
+
+    padding: 16px 35px;
+
+    background: white;
+    color: #4434a5;
+
+    border: none;
+    border-radius: 10px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cta-btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px #00000035;
+}
+
+/* الملاحظة */
+
+.cta-note {
+    margin-top: 25px;
+
+    color: #c6c0e8;
+    font-size: 13px;
+}
+
+/* تذييل الموقع */
+
+.footer {
+    width: 100%;
+    background: #080d19;
+    padding: 65px 7% 20px;
+
+    border-top: 1px solid #293653;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 45px;
+
+    padding-bottom: 45px;
+}
+
+/* معلومات المنصة */
+
+.footer-about p {
+    color: #929fbb;
+    font-size: 13px;
+    line-height: 2.2;
+
+    margin-top: 22px;
+    max-width: 300px;
+}
+
+/* روابط التذييل */
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+.footer-links h3 {
+    color: white;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.footer-links a {
+    color: #929fbb;
+    font-size: 13px;
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #927dff;
+    transform: translateX(-4px);
+}
+
+/* حقوق النشر */
+
+.footer-bottom {
+    border-top: 1px solid #293653;
+
+    padding-top: 22px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.footer-bottom p,
+.footer-bottom span {
+    color: #7f8ba5;
+    font-size: 12px;
+}
+
+/* ==============================
+   Responsive Design
+   المرحلة الثانية عشرة
+============================== */
+
+/* الشاشات المتوسطة - التابلت */
+@media (max-width: 992px) {
+
+    .courses-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .features-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+}
+
+/* شاشات الموبايل */
+@media (max-width: 600px) {
+
+    .courses-container {
+        grid-template-columns: 1fr;
+    }
+
+    .features-container {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-buttons {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero-stats {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero-buttons {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+@media (max-width: 600px) {
+
+    .navbar {
+        padding: 18px 16px;
+        gap: 14px;
+    }
+
+    .nav-links {
+        gap: 12px 18px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .nav-buttons {
+        gap: 10px;
+    }
+
+    .nav-buttons a,
+    .nav-buttons button {
+        padding: 12px 18px;
+        font-size: 14px;
+    }
+
+}
+/* Mobile UI Improvements */
+
+@media (max-width: 600px) {
+
+    section {
+        padding: 45px 18px;
+    }
+
+    .courses-section h2,
+    .features-section h2 {
+        font-size: 26px;
+        text-align: center;
+    }
+
+    .course-card,
+    .feature-card {
+        padding: 22px;
+        border-radius: 16px;
+    }
+
+    button,
+    .btn {
+        min-height: 46px;
+    }
+
+    body {
+        overflow-x: hidden;
+    }
+
+}
+
+/* Lessons Page */
+
+.lessons-hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: #111827;
+    color: white;
+}
+
+.lessons-hero h1 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.lessons-hero p {
+    font-size: 17px;
+    color: #b8c1d1;
+    line-height: 1.8;
+}
+
+.learning-paths {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.learning-paths h2 {
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.paths-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.path-card {
+    background: #1c2638;
+    padding: 30px;
+    border-radius: 16px;
+    color: white;
+    transition: 0.3s;
+}
+
+.path-card:hover {
+    transform: translateY(-8px);
+}
+
+.path-card h3 {
+    color: #7965ff;
+    font-size: 26px;
+}
+
+.path-card p {
+    color: #c3ccda;
+    line-height: 1.7;
+}
+
+.path-card button {
+    background: #7965ff;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .paths-container {
+        grid-template-columns: 1fr;
+    }
+
+    .lessons-hero h1 {
+        font-size: 28px;
+    }
+
+    .lessons-hero p {
+        font-size: 15px;
+    }
+
+    .learning-paths {
+        padding: 40px 18px;
+    }
+
+    .learning-paths h2 {
+        font-size: 26px;
+    }
+}
+
+.path-btn {
+    display: inline-block;
+    background: #7965ff;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.path-btn:hover {
+    background: #6651ed;
+    transform: translateY(-3px);
+}
+
+/* YouTube Video Section */
+
+.video-section {
+    padding: 50px 8%;
+    text-align: center;
+    color: white;
+}
+
+.video-section h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.video-container {
+    width: 100%;
+    max-width: 900px;
+    margin: auto;
+    aspect-ratio: 16 / 9;
+    background: #000;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid rgba(121, 101, 255, 0.4);
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.4);
+    transition: 0.3s ease;
+}
+
+.video-container:hover {
+    transform: scale(1.01);
+    box-shadow: 0 20px 55px rgba(121, 101, 255, 0.2);
+}
+.video-container iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+.video-channel {
+    color: #b8c1d1;
+    margin-top: 18px;
+    font-size: 15px;
+}
+.close-video-btn {
+    background: linear-gradient(135deg, #7965ff, #5140c9);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 20px;
+    transition: 0.3s ease;
+    box-shadow: 0 5px 15px rgba(121, 101, 255, 0.25);
+}
+
+.close-video-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(121, 101, 255, 0.4);
+    background: linear-gradient(135deg, #8c7aff, #624ee8);
+}
+.progress-section {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 25px;
+    background: #171c30;
+    border: 1px solid rgba(121, 101, 255, 0.3);
+    border-radius: 16px;
+    color: white;
+}
+
+.progress-section h3 {
+    margin-bottom: 20px;
+    font-size: 21px;
+}
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    color: #c5c9d8;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 12px;
+    background: #30364d;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, #7965ff, #a18fff);
+    border-radius: 20px;
+    transition: width 0.5s ease;
+}
+
+#completed-count {
+    margin-top: 12px;
+    color: #aeb6ca;
+    font-size: 14px;
+}
+/* Dashboard */
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 8%;
+    color: white;
+}
+
+.dashboard-header h1 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.dashboard-header p {
+    color: #aeb6ca;
+}
+
+.dashboard-container {
+    padding: 20px 8%;
+}
+
+.dashboard-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.stat-card {
+    background: #171c30;
+    border: 1px solid rgba(121, 101, 255, 0.3);
+    border-radius: 18px;
+    padding: 30px;
+    color: white;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    border-color: #7965ff;
+}
+
+.stat-card h3 {
+    color: #aeb6ca;
+    font-size: 17px;
+    margin-bottom: 18px;
+}
+
+.stat-card p {
+    color: #a18fff;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+    .dashboard-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .dashboard-stats {
+        grid-template-columns: 1fr;
+    }
+}
+/* Track Progress */
+
+.track-progress {
+    margin-top: 50px;
+    color: white;
+}
+
+.track-progress h2 {
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.track-card {
+    background: #171c30;
+    border: 1px solid rgba(121, 101, 255, 0.3);
+    border-radius: 16px;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+
+.track-card h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.track-card p {
+    color: #a18fff;
+    margin-bottom: 12px;
+}
+
+.track-card .progress-bar {
+    margin-bottom: 18px;
+}
+
+.track-card a {
+    display: inline-block;
+    color: white;
+    background: #7965ff;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.track-card a:hover {
+    background: #604bd8;
+}
+/* Continue Learning */
+
+.continue-learning {
+    margin-top: 50px;
+    color: white;
+}
+
+.continue-learning h2 {
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.continue-learning > p {
+    color: #aeb6ca;
+    margin-bottom: 25px;
+}
+
+.continue-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.continue-card {
+    background: #171c30;
+    border: 1px solid rgba(121, 101, 255, 0.3);
+    border-radius: 16px;
+    padding: 25px;
+    transition: 0.3s;
+}
+
+.continue-card:hover {
+    transform: translateY(-5px);
+    border-color: #7965ff;
+}
+
+.continue-card h3 {
+    color: #a18fff;
+    margin-bottom: 15px;
+}
+
+.continue-card p {
+    color: #aeb6ca;
+    margin-bottom: 20px;
+}
+
+.continue-card a {
+    display: inline-block;
+    background: #7965ff;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.continue-card a:hover {
+    background: #604bd8;
+}
+
+@media (max-width: 768px) {
+    .continue-cards {
+        grid-template-columns: 1fr;
+    }
+}
+/* Certificate Design */
+
+.certificate-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.certificate {
+    width: 100%;
+    max-width: 900px;
+    min-height: 550px;
+    padding: 55px 35px;
+    text-align: center;
+    background: #171c30;
+    border: 4px solid #7965ff;
+    outline: 2px solid #a18fff;
+    outline-offset: 8px;
+    border-radius: 15px;
+    color: white;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+}
+
+.certificate h1 {
+    color: #a18fff;
+    font-size: 35px;
+    margin-bottom: 35px;
+}
+
+.certificate h2 {
+    color: #ffffff;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.certificate p {
+    color: #c5c9d8;
+    font-size: 18px;
+    margin: 20px 0;
+}
+
+.certificate h3 {
+    color: #a18fff;
+    font-size: 32px;
+    margin: 25px 0;
+}
+
+.certificate-footer {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 65px;
+    color: #a18fff;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    .certificate {
+        padding: 35px 20px;
+    }
+
+    .certificate h1 {
+        font-size: 26px;
+    }
+
+    .certificate h2 {
+        font-size: 22px;
+    }
+
+    .certificate-footer {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
+/* Print Certificate Button */
+
+.print-btn {
+    display: block;
+    margin: 35px auto 0;
+    padding: 14px 35px;
+    background: linear-gradient(135deg, #7965ff, #a18fff);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.print-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(121, 101, 255, 0.3);
+}
+@media print {
+    body {
+        background: white !important;
+    }
+
+    .certificate-page {
+        min-height: auto;
+        padding: 0;
+    }
+
+    .certificate {
+        background: white !important;
+        color: black !important;
+        box-shadow: none;
+        border: 4px solid #7965ff;
+        outline: none;
+        min-height: 550px;
+    }
+
+    .certificate p,
+    .certificate h2 {
+        color: black !important;
+    }
+
+    .print-btn {
+        display: none !important;
+    }
+}
+
+/* Professional Login Page */
+
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+    background:
+        radial-gradient(circle at top right, rgba(121,101,255,0.18), transparent 35%),
+        radial-gradient(circle at bottom left, rgba(70,90,180,0.15), transparent 35%),
+        #0b1020;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 450px;
+    padding: 45px 35px;
+    background: rgba(23,28,48,0.95);
+    border: 1px solid rgba(121,101,255,0.3);
+    border-radius: 22px;
+    box-shadow: 0 25px 70px rgba(0,0,0,0.4);
+    color: white;
+}
+
+.login-card h1 {
+    text-align: center;
+    font-size: 27px;
+    color: #a18fff;
+    margin-bottom: 35px;
+}
+
+.login-card h2 {
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.login-card > p {
+    color: #aeb6ca;
+    margin-bottom: 30px;
+}
+
+.login-card form {
+    display: flex;
+    flex-direction: column;
+}
+
+.login-card label {
+    margin-bottom: 10px;
+    color: #d8dbee;
+}
+
+.login-card input {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 22px;
+    border: 1px solid #353c59;
+    border-radius: 10px;
+    background: #10162a;
+    color: white;
+    font-size: 15px;
+    outline: none;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+.login-card input:focus {
+    border-color: #7965ff;
+    box-shadow: 0 0 0 3px rgba(121,101,255,0.12);
+}
+
+.login-card button {
+    padding: 15px;
+    background: linear-gradient(135deg,#7965ff,#a18fff);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-card button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(121,101,255,0.25);
+}
+
+.login-card .register-link {
+    text-align: center;
+    margin-top: 25px;
+    margin-bottom: 0;
+    color: #aeb6ca;
+}
+
+.register-link a {
+    color: #a18fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.register-link a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+    .login-card {
+        padding: 35px 22px;
+    }
+}
+/* Password Wrapper */
+
+.password-wrapper {
+    position: relative;
+    width: 100%;
+    margin-bottom: 22px;
+}
+
+.password-wrapper input {
+    margin-bottom: 0;
+    padding-left: 75px;
+}
+
+.password-wrapper button {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    padding: 6px 10px;
+    background: transparent;
+    color: #a18fff;
+    font-size: 13px;
+    border: none;
+    cursor: pointer;
+}
+
+.password-wrapper button:hover {
+    transform: translateY(-50%);
+    box-shadow: none;
+}
+.form-message {
+    margin-top: 15px;
+    text-align: center;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.form-message.success {
+    color: #22c55e;
+}
+
+.form-message.error {
+    color: #ef4444;
+}
+/* تنسيق شريط التنقل في صفحة مسارات التعلم */
+body:has(.lessons-hero) .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 7%;
+    background: #101426;
+    border-bottom: 1px solid #292f48;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+body:has(.lessons-hero) .nav-buttons {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+body:has(.lessons-hero) .nav-buttons a {
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    color: white;
+    transition: 0.3s;
+}
+
+body:has(.lessons-hero) .nav-buttons a:hover {
+    transform: translateY(-2px);
+    opacity: 0.85;
+}
+
+body:has(.lessons-hero) .nav-buttons a:last-child {
+    background: transparent;
+    border: 1px solid #59617a;
+}
+.close-lesson-btn {
+    background: #ef4444;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 9px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 18px;
+    transition: 0.3s ease;
+}
+
+.close-lesson-btn:hover {
+    background: #dc2626;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(239, 68, 68, 0.25);
+}

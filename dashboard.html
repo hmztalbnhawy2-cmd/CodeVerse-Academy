@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة تحكم الطالب | CodeVerse Academy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="dashboard-header">
+    <div>
+        <h1>مرحباً بك في لوحة التحكم 👋</h1>
+        <p>مرحبًا بك، <span id="student-name">الطالب</span>!</p>
+        <p>تابع تقدمك واستكمل رحلة تعلم البرمجة.</p>
+    </div>
+
+    <a href="index.html" class="start-btn">الصفحة الرئيسية</a>
+    <button onclick="logout()" class="start-btn">
+    تسجيل الخروج
+</button>
+</header>
+
+<main class="dashboard-container">
+
+    <section class="dashboard-stats">
+        <div class="stat-card">
+            <h3>الكورسات</h3>
+            <p id="total-courses">3</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>الدروس المكتملة</h3>
+            <p id="total-completed">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>نسبة الإنجاز</h3>
+            <p id="overall-progress">0%</p>
+        </div>
+    </section>
+<section class="track-progress">
+
+    <h2>تقدمك في مسارات التعلم</h2>
+
+    <div class="track-card">
+        <h3>HTML</h3>
+        <p id="html-progress-text">0%</p>
+        <div class="progress-bar">
+            <div class="progress-fill" id="html-progress-fill"></div>
+        </div>
+        <a href="html-lessons.html">استكمل التعلم</a>
+    </div>
+
+    <div class="track-card">
+        <h3>CSS</h3>
+        <p id="css-progress-text">0%</p>
+        <div class="progress-bar">
+            <div class="progress-fill" id="css-progress-fill"></div>
+        </div>
+        <a href="css-lessons.html">استكمل التعلم</a>
+    </div>
+
+    <div class="track-card">
+        <h3>JavaScript</h3>
+        <p id="js-progress-text">0%</p>
+        <div class="progress-bar">
+            <div class="progress-fill" id="js-progress-fill"></div>
+        </div>
+        <a href="js-lessons.html">استكمل التعلم</a>
+    </div>
+
+</section>
+</main>
+<script src="script.js"></script>
+<script>
+   const studentName = checkLogin();
+
+if (studentName) {
+    document.getElementById("student-name").textContent = studentName;
+}
+    const htmlLessons = JSON.parse(
+        localStorage.getItem("htmlCompletedLessons") || "[]"
+    );
+
+    const cssLessons = JSON.parse(
+        localStorage.getItem("cssCompletedLessons") || "[]"
+    );
+
+    const jsLessons = JSON.parse(
+        localStorage.getItem("jsCompletedLessons") || "[]"
+    );
+
+    const totalCompleted =
+        htmlLessons.length + cssLessons.length + jsLessons.length;
+
+    const totalLessons = 9;
+
+    const progress = Math.round(
+        (totalCompleted / totalLessons) * 100
+    );
+
+    document.getElementById("total-courses").textContent = 3;
+    document.getElementById("total-completed").textContent = totalCompleted;
+    document.getElementById("overall-progress").textContent = progress + "%";
+    function updateTrackProgress(id, lessons) {
+    const percentage = Math.round((lessons.length / 3) * 100);
+
+    document.getElementById(id + "-progress-text").textContent =
+        percentage + "%";
+
+    document.getElementById(id + "-progress-fill").style.width =
+        percentage + "%";
+}
+
+updateTrackProgress("html", htmlLessons);
+updateTrackProgress("css", cssLessons);
+updateTrackProgress("js", jsLessons);
+</script>
+</body>
+</html>
