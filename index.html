@@ -16,7 +16,7 @@
 <body>
 
     
-<body>
+
 
     <!-- شريط التنقل -->
     <header class="navbar">
@@ -434,10 +434,10 @@
             والذكاء الاصطناعي مع CodeVerse Academy.
         </p>
 
-        <button class="cta-btn">
-            ابدأ رحلتك الآن
-            ←
-        </button>
+        <button class="cta-btn" onclick="openLearningPlan()">
+    ابدأ رحلتك الآن
+    ←
+</button>
 
         <div class="cta-note">
             ✨ ابدأ التعلم خطوة بخطوة من الصفر
@@ -446,6 +446,81 @@
     </div>
 
 </section>
+
+<!-- نافذة خطة التعلم -->
+<div class="learning-plan-overlay" id="learning-plan">
+
+    <div class="learning-plan-modal">
+
+        <button class="plan-close" onclick="closeLearningPlan()">×</button>
+
+        <span class="plan-badge">CODEVERSE ACADEMY</span>
+
+        <h2>رحلتك نحو <span>احتراف البرمجة</span></h2>
+
+        <p class="plan-intro">
+            خريطة طريق واضحة تساعدك على الانتقال من الصفر
+            إلى بناء مشاريعك التقنية بنفسك.
+        </p>
+
+        <div class="plan-timeline">
+
+            <div class="plan-step">
+                <span class="step-number">01</span>
+                <div>
+                    <h3>أساسيات تطوير الويب</h3>
+                    <p>تعلم HTML وأنشئ أول صفحة ويب خاصة بك.</p>
+                    <a href="html-lessons.html">ابدأ HTML ←</a>
+                </div>
+            </div>
+
+            <div class="plan-step">
+                <span class="step-number">02</span>
+                <div>
+                    <h3>التصميم وتنسيق المواقع</h3>
+                    <p>تعلم CSS وصمم واجهات عصرية ومتجاوبة.</p>
+                    <a href="css-lessons.html">ابدأ CSS ←</a>
+                </div>
+            </div>
+
+            <div class="plan-step">
+                <span class="step-number">03</span>
+                <div>
+                    <h3>البرمجة والتفاعل</h3>
+                    <p>تعلم JavaScript وأضف وظائف تفاعلية لمواقعك.</p>
+                    <a href="js-lessons.html">ابدأ JavaScript ←</a>
+                </div>
+            </div>
+
+            <div class="plan-step">
+                <span class="step-number">04</span>
+                <div>
+                    <h3>الذكاء الاصطناعي</h3>
+                    <p>اكتشف تقنيات الذكاء الاصطناعي وتطبيقاته.</p>
+                    <a href="ai-lessons.html">ابدأ الذكاء الاصطناعي ←</a>
+                </div>
+            </div>
+
+            <div class="plan-step">
+                <span class="step-number">05</span>
+                <div>
+                    <h3>المشاريع والتطبيق العملي</h3>
+                    <p>اجمع مهاراتك وابدأ في بناء مشاريعك الخاصة.</p>
+                    <a href="courses.html">استكشف الكورسات ←</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="plan-baccalaureate">
+            <h3>🎓 طالب البكالوريا المصرية 2027؟</h3>
+            <p>لديك مسار دراسي مستقل للبرمجة والذكاء الاصطناعي.</p>
+            <a href="bac-2027.html">انتقل إلى منهج البكالوريا ←</a>
+        </div>
+
+    </div>
+
+</div>
 
 <!-- تذييل الموقع -->
 
@@ -532,7 +607,7 @@
 
     <script src="script.js"></script>
 
-</body>
+
 
 
 </body>
