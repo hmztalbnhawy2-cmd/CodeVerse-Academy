@@ -1,0 +1,562 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بكالوريا 2027 | CodeVerse Academy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bac-page">
+
+    <header class="bac-navbar">
+        <a href="index.html" class="bac-brand">
+            <span class="bac-logo">C</span>
+            <span>CodeVerse <small>ACADEMY</small></span>
+        </a>
+
+        <nav class="bac-nav">
+            <a href="index.html">الرئيسية</a>
+            <a href="courses.html">الكورسات</a>
+            <a href="#curriculum">المنهج</a>
+        </nav>
+    </header>
+
+    <section class="bac-hero">
+        <div class="bac-hero-content">
+            <span class="bac-label">المسار التعليمي · 2027</span>
+            <h1>بكالوريا <span>2027</span></h1>
+            <h2>البرمجة والذكاء الاصطناعي</h2>
+            <p>
+                ابدأ رحلتك التعليمية من هنا، وتعلّم المنهج خطوة بخطوة
+                من خلال شرح الدروس ومتابعة تقدمك.
+            </p>
+
+            <a href="#curriculum" class="bac-hero-btn">
+                استكشف المنهج
+                <span>←</span>
+            </a>
+        </div>
+
+        <div class="bac-hero-visual">
+            <div class="bac-visual-card">
+                <span class="bac-visual-icon">⌘</span>
+                <h3>Programming</h3>
+                <p>Artificial Intelligence</p>
+                <div class="bac-code-line"></div>
+                <div class="bac-code-line short"></div>
+                <div class="bac-code-line medium"></div>
+            </div>
+            <div class="bac-floating-icon">AI</div>
+            <div class="bac-floating-number">2027</div>
+        </div>
+    </section>
+
+    <section class="bac-curriculum-overview" id="curriculum">
+        <div class="bac-section-heading">
+            <span>خريطة التعلم</span>
+            <h2>محتوى المنهج</h2>
+            <p>أربع وحدات تعليمية لتنظيم رحلتك في المنهج.</p>
+        </div>
+
+        <div class="bac-units-grid">
+
+            <a href="#unit-1" class="bac-unit-card">
+                <span class="bac-unit-index">01</span>
+                <span class="bac-unit-icon">✦</span>
+                <h3>تكنولوجيا المعلومات والمجتمع</h3>
+                <p>الوحدة الأولى</p>
+                <span class="bac-unit-link">استعرض الدروس ←</span>
+            </a>
+
+            <a href="#unit-2" class="bac-unit-card">
+                <span class="bac-unit-index">02</span>
+                <span class="bac-unit-icon">⌘</span>
+                <h3>الأمن السيبراني</h3>
+                <p>الوحدة الثانية</p>
+                <span class="bac-unit-link">استعرض الدروس ←</span>
+            </a>
+
+            <a href="#unit-3" class="bac-unit-card">
+                <span class="bac-unit-index">03</span>
+                <span class="bac-unit-icon">〈〉</span>
+                <h3>تطبيقات الويب</h3>
+                <p>الوحدة الثالثة</p>
+                <span class="bac-unit-link">استعرض الدروس ←</span>
+            </a>
+
+            <a href="#unit-4" class="bac-unit-card">
+                <span class="bac-unit-index">04</span>
+                <span class="bac-unit-icon">◈</span>
+                <h3>تصميم الويب والوسائط</h3>
+                <p>الوحدة الرابعة</p>
+                <span class="bac-unit-link">استعرض الدروس ←</span>
+            </a>
+
+        </div>
+    </section>
+
+
+<div class="curriculum-lessons">
+
+<div class="bac-progress">
+
+    <div class="bac-progress-heading">
+        <div>
+            <span class="bac-progress-label">LEARNING DASHBOARD</span>
+            <h2>رحلتك التعليمية</h2>
+            <p>تابع إنجازك في منهج البرمجة والذكاء الاصطناعي</p>
+        </div>
+        <div class="bac-progress-icon">🏆</div>
+    </div>
+
+    <div class="bac-stats-grid">
+
+        <div class="bac-stat-card">
+            <span class="bac-stat-icon">📚</span>
+            <span class="bac-stat-title">إجمالي الدروس</span>
+            <strong>14</strong>
+            <small>درس تعليمي</small>
+        </div>
+
+        <div class="bac-stat-card">
+            <span class="bac-stat-icon">✓</span>
+            <span class="bac-stat-title">دروس مكتملة</span>
+            <strong id="bac-done-number">0</strong>
+            <small>تم إنجازها</small>
+        </div>
+
+        <div class="bac-stat-card">
+            <span class="bac-stat-icon">⏳</span>
+            <span class="bac-stat-title">دروس متبقية</span>
+            <strong id="bac-remaining-number">14</strong>
+            <small>في انتظارك</small>
+        </div>
+
+    </div>
+
+    <div class="bac-progress-details">
+        <div class="bac-progress-info">
+            <div>
+                <h3>مستوى تقدمك</h3>
+                <p id="bac-completed-count">أكملت 0 من 14 درس</p>
+            </div>
+
+            <strong id="bac-progress-text">0%</strong>
+        </div>
+
+        <div class="bac-progress-bar">
+            <div class="bac-progress-fill" id="bac-progress-fill"></div>
+        </div>
+
+        <div class="bac-progress-footer">
+            <span>بداية الرحلة</span>
+            <span>إكمال المنهج</span>
+        </div>
+    </div>
+
+<div id="bac-certificate-area" class="bac-certificate-promo">
+    <div class="bac-promo-icon">🏆</div>
+    <div class="bac-promo-content">
+        <span>YOUR ACHIEVEMENT</span>
+        <h3>شهادتك بانتظارك!</h3>
+        <p>أكمل دروس المنهج الأربعة عشر واحصل على شهادة إنجازك من CodeVerse Academy.</p>
+        <button onclick="openBacCertificate()" class="bac-hero-btn">
+            اكتشف شهادتي ←
+        </button>
+    </div>
+</div>
+<div id="bac-message" class="bac-message-overlay" style="display:none;">
+    <div class="bac-message-box">
+        <div class="bac-message-icon">🏆</div>
+        <h2 id="bac-message-title">شهادتك في انتظارك!</h2>
+        <p id="bac-message-text"></p>
+        <button onclick="document.getElementById('bac-message').style.display='none'">
+            سأكمل رحلتي
+        </button>
+    </div>
+</div>
+</div>
+
+   
+<div class="unit-section" id="unit-1">
+    <div class="unit-heading">
+        <span class="unit-number">01</span>
+        <div>
+            <h2>الوحدة الأولى</h2>
+            <p>تكنولوجيا المعلومات والمجتمع</p>
+        </div>
+    </div>
+
+    <div class="paths-container">
+
+        <div class="path-card">
+    <span class="lesson-number">01</span>
+    <h3>تطور تكنولوجيا المعلومات والتحول الاجتماعي</h3>
+    <p>الدرس الأول من الوحدة الأولى</p>
+
+    <button class="start-btn" onclick="playBacLesson('Fr23GSX7_AA', 'الدرس الأول: تطور تكنولوجيا المعلومات والتحول الاجتماعي')">
+        مشاهدة الدرس
+    </button>
+
+    <button class="start-btn" onclick="completeBacLesson(1)">
+        تم إكمال الدرس
+    </button>
+</div>
+
+        <div class="path-card">
+    <span class="lesson-number">02</span>
+    <h3>كيف يعمل الذكاء الاصطناعي؟</h3>
+    <p>الدرس الثاني من الوحدة الأولى</p>
+
+    <button class="start-btn" onclick="playBacLesson('hsn5fRuL_uc', 'الدرس الثاني: كيف يعمل الذكاء الاصطناعي؟')">
+        مشاهدة الدرس
+    </button>
+
+    <button class="start-btn" onclick="completeBacLesson(2)">
+        تم إكمال الدرس
+    </button>
+</div>
+
+        <div class="path-card">
+    <span class="lesson-number">03</span>
+    <h3>الذكاء الاصطناعي في الحياة اليومية والصناعة</h3>
+    <p>الدرس الثالث من الوحدة الأولى</p>
+
+    <button class="start-btn" onclick="playBacLesson('g-2nb7fxpl4', 'الدرس الثالث: الذكاء الاصطناعي في الحياة اليومية والصناعة')">
+        مشاهدة الدرس
+    </button>
+
+    <button class="start-btn" onclick="completeBacLesson(3)">
+        
+        تم إكمال الدرس
+    </button>
+</div>
+       <div class="path-card">
+    <span class="lesson-number">04</span>
+    <h3>القضايا الأخلاقية المتعلقة بالذكاء الاصطناعي</h3>
+    <p>الدرس الرابع من الوحدة الأولى</p>
+
+    <button class="start-btn" onclick="playBacLesson('ncQ0_6npBdc', 'الدرس الرابع: القضايا الأخلاقية المتعلقة بالذكاء الاصطناعي')">
+        مشاهدة الدرس
+    </button>
+
+    <button class="start-btn" onclick="completeBacLesson(4)">
+        تم إكمال الدرس
+    </button>
+</div>
+
+    </div>
+</div>
+
+        </div>
+    </div>
+
+    
+<div class="unit-section" id="unit-2">
+    <div class="unit-heading">
+        <span class="unit-number">02</span>
+        <div>
+            <h2>الوحدة الثانية</h2>
+            <p>الأمن السيبراني</p>
+        </div>
+    </div>
+
+    <div class="paths-container">
+
+        <div class="path-card">
+    <span class="lesson-number">01</span>
+    <h3>تقنيات التشفير والمصادقة</h3>
+    <p>الدرس الأول من الوحدة الثانية</p>
+
+    <button class="start-btn" onclick="playBacLesson('mzX4u8HTRCM', 'الدرس 2-1: تقنيات التشفير والمصادقة')">
+        مشاهدة الدرس
+    </button>
+
+    <button class="start-btn" onclick="completeBacLesson(5)">
+        تم إكمال الدرس
+    </button>
+</div>
+
+        <div class="path-card">
+    <span class="lesson-number">02</span>
+    <h3>تصميم أمن الشبكات</h3>
+    <p>الدرس الثاني من الوحدة الثانية</p>
+
+    <button class="start-btn" onclick="playBacLesson('JzCm1yo-hTs', 'الدرس 2-2: تصميم أمن الشبكات')">
+        مشاهدة الدرس
+    </button>
+
+    <button class="start-btn" onclick="completeBacLesson(6)">
+        تم إكمال الدرس
+    </button>
+</div>
+
+       <div class="path-card">
+    <span class="lesson-number">03</span>
+    <h3>الاستجابة للحوادث وإدارة المخاطر</h3>
+    <p>الدرس الثالث من الوحدة الثانية</p>
+
+    <button class="start-btn" onclick="playBacLesson('zRvR81GrhoE', 'الدرس 2-3: الاستجابة للحوادث وإدارة المخاطر')">
+        مشاهدة الدرس
+    </button>
+
+    <button class="start-btn" onclick="completeBacLesson(7)">
+        تم إكمال الدرس
+    </button>
+</div>
+
+    </div>
+</div>
+
+
+    <div class="unit-section" id="unit-3">
+    <div class="unit-heading">
+        <span class="unit-number">03</span>
+        <div>
+            <h2>الوحدة الثالثة</h2>
+            <p>تطبيقات الويب</p>
+        </div>
+    </div>
+
+    <div class="paths-container">
+        <div class="path-card">
+    <span class="lesson-number">01</span>
+    <h3>البنية العامة لتطبيقات الويب</h3>
+    <p>الدرس الأول من الوحدة الثالثة</p>
+
+    <button class="start-btn" onclick="playBacLesson('Fk0hPhbRNGA', 'الدرس 3-1: البنية العامة لتطبيقات الويب')">
+        مشاهدة الدرس
+    </button>
+
+    <button class="start-btn" onclick="completeBacLesson(8)">
+        تم إكمال الدرس
+    </button>
+</div>
+
+       <div class="path-card">
+    <span class="lesson-number">02</span>
+    <h3>طرق اتصال تطبيقات الويب</h3>
+    <p>الدرس الثاني من الوحدة الثالثة</p>
+
+    <button class="start-btn" onclick="playBacLesson('qDmRiNFNrwQ', 'الدرس 3-2: طرق اتصال تطبيقات الويب')">
+        مشاهدة الدرس
+    </button>
+
+    <button class="start-btn" onclick="completeBacLesson(9)">
+        تم إكمال الدرس
+    </button>
+</div>
+
+       <div class="path-card">
+    <span class="lesson-number">03</span>
+    <h3>أساسيات تقنية الواجهة الأمامية</h3>
+    <p>الدرس الثالث من الوحدة الثالثة</p>
+
+    <button class="start-btn" onclick="playBacLesson('kxMwrilC4Ak', 'الدرس 3-3: أساسيات تقنية الواجهة الأمامية')">
+        مشاهدة الدرس
+    </button>
+
+    <button class="start-btn" onclick="completeBacLesson(10)">
+        تم إكمال الدرس
+    </button>
+</div>
+    </div>
+</div>
+
+   
+<div class="unit-section" id="unit-4">
+    <div class="unit-heading">
+        <span class="unit-number">04</span>
+        <div>
+            <h2>الوحدة الرابعة</h2>
+            <p>تصميم الويب والوسائط</p>
+        </div>
+    </div>
+
+    <div class="paths-container">
+        <div class="path-card">
+            <span class="lesson-number">01</span>
+            <h3>أنواع الوسائط وخصائصها</h3>
+            <p>الدرس الأول من الوحدة الرابعة</p>
+            <button class="start-btn" onclick="playBacLesson('dntPoFkn500', 'الدرس 4-1: أنواع الوسائط وخصائصها')">مشاهدة الدرس</button>
+            <button class="start-btn" onclick="completeBacLesson(11)">تم إكمال الدرس</button>
+        </div>
+
+        <div class="path-card">
+            <span class="lesson-number">02</span>
+            <h3>تصميم المعلومات وتجربة المستخدم للمواقع الإلكترونية</h3>
+            <p>الدرس الثاني من الوحدة الرابعة</p>
+            <button class="start-btn" onclick="playBacLesson('zMY8cnAApro', 'الدرس 4-2: تصميم المعلومات وتجربة المستخدم للمواقع الإلكترونية')">مشاهدة الدرس</button>
+<button class="start-btn" onclick="completeBacLesson(12)">تم إكمال الدرس</button>
+        </div>
+
+        <div class="path-card">
+            <span class="lesson-number">03</span>
+            <h3>طرق تقييم المواقع الإلكترونية</h3>
+            <p>الدرس الثالث من الوحدة الرابعة</p>
+            <button class="start-btn" onclick="playBacLesson('9ympK_0sSNo', 'الدرس 4-3: طرق تقييم المواقع الإلكترونية')">مشاهدة الدرس</button>
+<button class="start-btn" onclick="completeBacLesson(13)">تم إكمال الدرس</button>
+        </div>
+
+        <div class="path-card">
+            <span class="lesson-number">04</span>
+            <h3>عملية التحسين التكراري للمواقع الإلكترونية</h3>
+            <p>الدرس الرابع من الوحدة الرابعة</p>
+            <button class="start-btn" onclick="playBacLesson('0MHkob8lsrs', 'الدرس 4-4: عملية التحسين التكراري للمواقع الإلكترونية')">مشاهدة الدرس</button>
+            <button class="start-btn" onclick="completeBacLesson(14)">تم إكمال الدرس</button>
+        </div>
+    </div>
+</div>
+
+
+
+<div id="bac-video-player" class="bac-player">
+
+    <div class="bac-player-header">
+        <div>
+            <span class="bac-player-label">CODEVERSE LEARNING</span>
+            <h2 id="bac-video-title">شرح الدرس</h2>
+        </div>
+
+        <span class="bac-live-indicator">● الدرس الآن</span>
+    </div>
+
+    <div class="bac-video-frame">
+    <iframe
+        id="bac-youtube-video"
+        src=""
+        title="شرح منهج البكالوريا 2027"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
+    </iframe>
+</div>
+
+    <div class="bac-player-footer">
+        <div class="bac-player-info">
+            <span>▶</span>
+            <p>استمتع بمشاهدة الدرس وواصل رحلتك التعليمية</p>
+        </div>
+
+        <button class="bac-close-player" onclick="closeBacVideo()">
+            إغلاق الفيديو ✕
+        </button>
+    </div>
+
+</div>
+
+
+</div>
+
+    </section>
+
+<script>
+const totalBacLessons = 14;
+let completedBacLessons = JSON.parse(
+    localStorage.getItem("bacCompletedLessons") || "[]"
+);
+
+
+function updateBacProgress() {
+    const count = completedBacLessons.length;
+    const remaining = totalBacLessons - count;
+
+    const percentage = Math.round(
+        (count / totalBacLessons) * 100
+    );
+
+    document.getElementById("bac-progress-text").textContent =
+        percentage + "%";
+
+    document.getElementById("bac-progress-fill").style.width =
+        percentage + "%";
+
+    document.getElementById("bac-completed-count").textContent =
+        "أكملت " + count + " من " + totalBacLessons + " درس";
+
+    document.getElementById("bac-done-number").textContent =
+        count;
+
+    document.getElementById("bac-remaining-number").textContent =
+        remaining;
+
+    document.querySelectorAll(".path-card").forEach((card) => {
+        const button = card.querySelector(
+            'button[onclick^="completeBacLesson"]'
+        );
+
+        if (!button) return;
+
+        const lessonNumber = Number(
+            button.getAttribute("onclick").match(/\d+/)[0]
+        );
+
+        if (completedBacLessons.includes(lessonNumber)) {
+            button.textContent = "تم إكمال الدرس ✓";
+            button.disabled = true;
+        }
+    });
+
+    const certificateArea =
+        document.getElementById("bac-certificate-area");
+
+    if (certificateArea) {
+        certificateArea.style.display = "block";
+    }
+}
+
+function openBacCertificate() {
+    const completedLessons = JSON.parse(
+        localStorage.getItem("bacCompletedLessons") || "[]"
+    );
+
+    if (completedLessons.length >= 14) {
+        window.location.href = "bac-certificate.html";
+    } else {
+        const remaining = 14 - completedLessons.length;
+
+        document.getElementById("bac-message-title").textContent =
+            "شهادتك في انتظارك! 🏆";
+
+        document.getElementById("bac-message-text").textContent =
+            `أكملت ${completedLessons.length} من 14 درسًا. يتبقى لك ${remaining} درسًا فقط لتحصل على شهادتك!`;
+
+        document.getElementById("bac-message").style.display = "flex";
+    }
+}
+
+function completeBacLesson(lessonNumber) {
+    if (!completedBacLessons.includes(lessonNumber)) {
+        completedBacLessons.push(lessonNumber);
+
+        localStorage.setItem(
+            "bacCompletedLessons",
+            JSON.stringify(completedBacLessons)
+        );
+
+        updateBacProgress();
+    }
+}
+
+function playBacLesson(videoId, title) {
+    const player = document.getElementById("bac-video-player");
+    const video = document.getElementById("bac-youtube-video");
+
+    document.getElementById("bac-video-title").textContent = title;
+    video.src = "https://www.youtube.com/embed/" + videoId;
+
+    player.style.display = "block";
+    player.scrollIntoView({ behavior: "smooth" });
+}
+
+function closeBacVideo() {
+    document.getElementById("bac-video-player").style.display = "none";
+    document.getElementById("bac-youtube-video").src = "";
+}
+
+updateBacProgress();
+</script>
+
+</body>
+</html>

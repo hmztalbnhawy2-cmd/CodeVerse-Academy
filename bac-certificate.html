@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شهادة إتمام البكالوريا | CodeVerse Academy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bac-certificate-page">
+
+    <div class="bac-certificate">
+
+        <div class="certificate-top-line"></div>
+
+        <div class="certificate-brand">
+            <span class="certificate-logo">C</span>
+            <h2>CodeVerse Academy</h2>
+            <span>LEARN • BUILD • CREATE</span>
+        </div>
+
+        <div class="certificate-decoration">✦</div>
+
+        <span class="certificate-small-title">شهادة إتمام المنهج</span>
+
+        <h1>شهادة إنجاز</h1>
+
+        <p class="certificate-intro">
+            تشهد أكاديمية CodeVerse بأن الطالب
+        </p>
+
+        <h2 id="bac-student-name" class="certificate-student">
+            اسم الطالب
+        </h2>
+
+        <p class="certificate-description">
+            قد أتم بنجاح جميع دروس منهج
+        </p>
+
+        <h2 class="certificate-course">
+            البرمجة والذكاء الاصطناعي
+        </h2>
+
+        <p class="certificate-year">
+            البكالوريا المصرية 2027
+        </p>
+
+        <div class="certificate-seal">★</div>
+
+        <div class="certificate-bottom">
+            <div>
+                <strong>CodeVerse Academy</strong>
+                <span>الجهة التعليمية</span>
+            </div>
+
+            <div>
+                <strong id="bac-certificate-date">2027</strong>
+                <span>تاريخ الإتمام</span>
+            </div>
+        </div>
+
+        <div class="certificate-bottom-line"></div>
+
+    </div>
+
+    <div class="certificate-actions">
+        <button onclick="window.print()">طباعة الشهادة</button>
+        <a href="bac-2027.html">العودة للمنهج</a>
+    </div>
+
+    <script>
+    const completedLessons = JSON.parse(
+        localStorage.getItem("bacCompletedLessons") || "[]"
+    );
+
+    if (completedLessons.length < 14) {
+        alert("يجب إكمال جميع دروس المنهج للحصول على الشهادة.");
+        window.location.href = "bac-2027.html";
+    } else {
+        const studentName =
+            localStorage.getItem("studentName") || "طالب CodeVerse";
+
+        document.getElementById("bac-student-name").textContent =
+            studentName;
+
+        document.getElementById("bac-certificate-date").textContent =
+            new Date().toLocaleDateString("ar-EG");
+    }
+</script>
+</body>
+</html>
